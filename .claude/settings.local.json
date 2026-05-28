@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(kill %1)",
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill -9)",
+      "Bash(curl -s -X POST http://localhost:3000/api/search -H 'Content-Type: application/json' -d '{\"query\":\"I want to make diffusion LLM decoding faster by reducing remask redundancy\"}')",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} in %{time_total}s\" --connect-timeout 10 https://api.openai.com/v1/models)",
+      "Bash(curl -s -X POST http://localhost:3000/api/search -H 'Content-Type: application/json' -d '{\"query\":\"diffusion LLM decoding remask redundancy training-free pruning\"}')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('Source: OpenAI' if d.get\\('relatedWorks',[]\\)[0].get\\('source'\\)=='arxiv' and len\\(d.get\\('keyFindings',[]\\)\\)>3 else 'Mock fallback'\\); print\\('Title:', d.get\\('suggestedTitle',''\\)[:80]\\); print\\('Papers:', len\\(d.get\\('relatedWorks',[]\\)\\)\\); print\\('Runtime:', d.get\\('id',''\\)\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(npm ls *)",
+      "Bash(node -e \"console.log\\(require\\('undici'\\).ProxyAgent ? 'undici ProxyAgent available' : 'not available'\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"critique\",\"tree\":{\"id\":\"t1\",\"idea\":\"diffusion LLM decoding\",\"title\":\"test\",\"createdAt\":\"2025-01-01\",\"nodes\":[{\"id\":\"1\",\"title\":\"Test\",\"type\":\"seed\",\"summary\":\"test\",\"details\":\"test\",\"status\":\"generated\",\"children\":[],\"suggestedActions\":[]}],\"edges\":[]}}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"generate-tree\",\"idea\":\"I want to make diffusion LLM decoding faster by reducing remask redundancy\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"digest-context\",\"rawText\":\"Related papers:\\\\n- MDLM \\(Austin et al., 2023\\): Masked diffusion language models\\\\n- ReCredit \\(2025\\): Calibrates token confidence\\\\n- GENIE \\(2024\\): Adaptive masking schedules\\\\n\\\\nBaselines: fixed remask schedule, confidence-based pruning, random masking\\\\n\\\\nMetrics: TPS, BLEU, convergence steps\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"generate-tree\",\"idea\":\"diffusion LLM decoding remask redundancy\"}')",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'Provider: {d[\\\\\"provider\\\\\"]}, Nodes: {len\\(d[\\\\\"result\\\\\"][\\\\\"nodes\\\\\"]\\)}'\\)\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"digest-context\",\"rawText\":\"Papers:\\\\n- MDLM \\(Austin 2023\\): Masked diffusion LMs, foundational\\\\n- ReCredit \\(2025\\): Confidence calibration, needs extra passes\\\\n- SEDD \\(2024\\): Score entropy for discrete diffusion\\\\n\\\\nBaselines: fixed remask schedule, confidence pruning, random masking\\\\n\\\\nMetrics: TPS at iso-quality, BLEU retention, convergence steps\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/ai -H 'Content-Type: application/json' -d '{\"operation\":\"digest-context\",\"rawText\":\"Papers:\\\\n- MDLM \\(Austin et al., 2023\\): Masked diffusion language models, foundational work for discrete diffusion text generation\\\\n- ReCredit \\(2025\\): Calibrates token confidence for early stopping in diffusion models\\\\n\\\\nBaselines: fixed remask schedule, confidence-based pruning\\\\n\\\\nMetrics: TPS at iso-quality, BLEU retention\"}')"
+    ]
+  }
+}
